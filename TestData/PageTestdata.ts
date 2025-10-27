@@ -1,0 +1,21 @@
+export const PageTestData = {
+    username: `Admin`,
+    password: `admin123`,
+    User_Management: `User Management`,
+    TestData1: `1`,
+    TestData2: `2`,
+    TestData3: `3`,
+    TestData4: `4`,
+    Enabled: `Enabled`,
+    Test_Employee: `Testf M Employee`,
+    Testuser: `Testuser`,
+    Updateduser: `UpdatedUser`,
+    PIM: `PIM`,
+    lastName: `lastName`,
+    fistName: `firstName`,
+    middleName: `middleName`,
+    Testf: `Testf`,
+    M: `M`,
+    Employee: `Employee`,
+    UserPassword: `Test@123`
+}

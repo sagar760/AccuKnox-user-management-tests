@@ -1,0 +1,22 @@
+{
+  "name": "assignment",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test":"npx playwright test",
+    "test:AdminModule":"npx playwright test A-AdminModule.test.ts --project=chromium",
+    "test:UserCreationModule":"npx playwright test B-UserCreationModule.test.ts --project=chromium",
+    "test:SearchUserModule":"npx playwright test C-SearchUserModule.test.ts --project=chromium",
+    "test:EditUserModule":"npx playwright test D-EditUserModule.test.ts --project=chromium",
+    "test:ValidateUpdateModule":"npx playwright test E-ValidateUpdateModule.test.ts --project=chromium",
+    "test:DeleteUserModule":"npx playwright test F-DeleteUserModule.test.ts --project=chromium"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.9.1"
+  }
+}
