@@ -49,7 +49,7 @@ Make sure you have the following installed:
 - Git (optional)
 
 2️. Clone the Repository
-git clone <repository_url>
+git clone https://github.com/sagar760/AccuKnox-user-management-tests/tree/main
 cd ASSIGNMENT
 
 3️. Install Dependencies
